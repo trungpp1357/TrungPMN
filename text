@@ -1,0 +1,10 @@
+/admin/
+  ├── index.html         # Trang đăng nhập
+  ├── dashboard.html     # Trang quản trị chính
+  ├── products.html      # Quản lý sản phẩm
+  ├── orders.html        # Quản lý đơn hàng
+  ├── users.html         # Quản lý người dùng
+  ├── css/
+  │   └── admin.css      # CSS cho admin
+  └── js/
+      └── admin.js       # JavaScript cho admin

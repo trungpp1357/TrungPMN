@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng điều khiển | Elegance Fashion Admin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h3>Elegance Fashion</h3>
+                <p>Hệ thống Quản trị</p>
+            </div>
+            
+            <ul class="sidebar-menu">
+                <li><a href="dashboard.html" class="active"><i class="fas fa-tachometer-alt"></i> Bảng điều khiển</a></li>
+                <li><a href="products.html"><i class="fas fa-tshirt"></i> Quản lý Sản phẩm</a></li>
+                <li><a href="orders.html"><i class="fas fa-shopping-cart"></i> Quản lý Đơn hàng</a></li>
+                <li><a href="users.html"><i class="fas fa-users"></i> Quản lý Người dùng</a></li>
+                <li><a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Đăng xuất</a></li>
+            </ul>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <header class="admin-header">
+                <h2>Bảng điều khiển</h2>
+                <div class="user-info">
+                    <span id="adminName"></span>
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Thống kê nhanh -->
+                <div class="dashboard-stats">
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-shopping-cart"></i> Tổng đơn hàng</h3>
+                        <p class="stat-number">1,245</p>
+                        <p class="stat-change"><i class="fas fa-arrow-up"></i> 12% so với tháng trước</p>
+                    </div>
+                    
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-dollar-sign"></i> Doanh thu</h3>
+                        <p class="stat-number">$28,450</p>
+                        <p class="stat-change"><i class="fas fa-arrow-up"></i> 8% so với tháng trước</p>
+                    </div>
+                    
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-users"></i> Người dùng mới</h3>
+                        <p class="stat-number">324</p>
+                        <p class="stat-change"><i class="fas fa-arrow-up"></i> 5% so với tháng trước</p>
+                    </div>
+                    
+                    <div class="dashboard-card">
+                        <h3><i class="fas fa-tshirt"></i> Sản phẩm</h3>
+                        <p class="stat-number">78</p>
+                        <p class="stat-change"><i class="fas fa-plus"></i> Thêm mới</p>
+                    </div>
+                </div>
+                
+                <!-- Đơn hàng mới nhất -->
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-clock"></i> Đơn hàng gần đây</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Mã đơn</th>
+                                <th>Khách hàng</th>
+                                <th>Ngày đặt</th>
+                                <th>Tổng tiền</th>
+                                <th>Trạng thái</th>
+                                <th>Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#ORD-2023-001</td>
+                                <td>Nguyễn Văn A</td>
+                                <td>15/10/2023</td>
+                                <td>$125.00</td>
+                                <td><span class="status completed">Hoàn thành</span></td>
+                                <td>
+                                    <button class="btn-action btn-edit"><i class="fas fa-eye"></i></button>
+                                </td>
+                            </tr>
+                            <!-- Thêm các đơn hàng khác -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+    <script>
+        // Kiểm tra đăng nhập khi trang load
+        document.addEventListener('DOMContentLoaded', function() {
+            const auth = checkAdminAuth();
+            document.getElementById('adminName').textContent = auth.fullName;
+            
+            // Xử lý đăng xuất
+            document.getElementById('logoutBtn').addEventListener('click', function(e) {
+                e.preventDefault();
+                adminLogout();
+            });
+        });
+    </script>
+</body>
+</html>

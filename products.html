@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Elegance Fashion</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Elegance Fashion</div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="products.html"><i class="fas fa-tshirt"></i> Products</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span id="cartCount">0</span></a></li>
+                <li id="authLink"><a href="login.html"><i class="fas fa-user"></i> Login</a></li>
+                <li><a href="contact.html"><i class="fas fa-headset"></i> Support</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Our Products</h1>
+        <div class="product-filters">
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="men">Men's Fashion</option>
+                <option value="women">Women's Fashion</option>
+                <option value="accessories">Accessories</option>
+            </select>
+            <select id="sortBy">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="newest">Newest Arrivals</option>
+            </select>
+        </div>
+        <div class="product-grid">
+            <div class="product-card" data-id="1" data-category="men">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')">
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3>Men's Premium Shirt</h3>
+                    <p class="price">$49.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="2" data-category="women">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1539008835657-9e8e9680e956?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')">
+                    <span class="product-badge">Sale</span>
+                </div>
+                <div class="product-info">
+                    <h3>Women's Elegant Dress</h3>
+                    <p class="price">$79.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="3" data-category="men">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="product-info">
+                    <h3>Designer Jeans</h3>
+                    <p class="price">$59.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="4" data-category="women">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1551028719-00167b16eac5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="product-info">
+                    <h3>Leather Jacket</h3>
+                    <p class="price">$129.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="5" data-category="men">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1527719327859-c6ce80353573?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')">
+                    <span class="product-badge">Popular</span>
+                </div>
+                <div class="product-info">
+                    <h3>Casual T-Shirt</h3>
+                    <p class="price">$24.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="6" data-category="men">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="product-info">
+                    <h3>Formal Suit</h3>
+                    <p class="price">$199.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="7" data-category="women">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="product-info">
+                    <h3>Summer Shorts</h3>
+                    <p class="price">$34.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="8" data-category="women">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="product-info">
+                    <h3>Winter Coat</h3>
+                    <p class="price">$149.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="9" data-category="accessories">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1590874103328-eac38a683ce7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')">
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3>Designer Handbag</h3>
+                    <p class="price">$89.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="10" data-category="accessories">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="product-info">
+                    <h3>Leather Belt</h3>
+                    <p class="price">$39.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="11" data-category="accessories">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="product-info">
+                    <h3>Silk Scarf</h3>
+                    <p class="price">$29.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+            <div class="product-card" data-id="12" data-category="accessories">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80')">
+                    <span class="product-badge">Sale</span>
+                </div>
+                <div class="product-info">
+                    <h3>Designer Sunglasses</h3>
+                    <p class="price">$59.99</p>
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn btn-outline wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Customer Care</h3>
+                <ul>
+                    <li><a href="contact.html"><i class="fas fa-question-circle"></i> Help Center</a></li>
+                    <li><a href="#"><i class="fas fa-comments"></i> FAQs</a></li>
+                    <li><a href="#"><i class="fas fa-exchange-alt"></i> Returns & Exchanges</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#"><i class="fas fa-info-circle"></i> Our Story</a></li>
+                    <li><a href="#"><i class="fas fa-blog"></i> Blog</a></li>
+                    <li><a href="#"><i class="fas fa-briefcase"></i> Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+                <p><i class="fas fa-phone"></i> +1 (800) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> support@elegancefashion.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 Elegance Fashion. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="chat-button">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
